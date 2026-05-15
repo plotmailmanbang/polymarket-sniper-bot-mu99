@@ -1,4 +1,4 @@
-# 
+# automatic Polymarket Automation Script | trailing-stops + sentiment-analysis offers the most advanced Polymarket automation-script, with trailing-stops and sentiment-analysis.
 
 
 
